@@ -119,7 +119,7 @@ extension AudioController {
             case .tractorBeamLong, .hangar, .resistanceAlarmLoop, .dreadnoughtAlarm, .liftOff, .patrolConfirmRequest, .patrolDisengagePropulsion, .patrolFinalWarning, .patrolIntro, .patrolIntro2, .patrolPiracyZone, .patrolPowerDown, .patrolPrepareBoarding, .patrolStandby, .patrolTractorBeam, .patrolYoullStandby, .reyIntro, .huxHologram, .comlink, .preshow, .mainTitle, .villainTheme, .sienarAvenger, .ultimateClimax, .endingAndFinale: .m4a
             case .imperialFighterLoop, .imperialFighterBlast, .imperialFighter2Blasts: .mp3
             #endif
-            case .hyperspaceJumpInternal, .hyperspaceJumpExternal, .cargoBayAmbience: .m4a
+            case .hyperspaceJumpInternal, .hyperspaceJumpExternal, .cargoBayAmbience, .alarmLoop, .alarmHighLoop, .dataStream: .m4a
             case .message, .fighterEngineLoop, .shipPassBy10, .cyberChime2, .hullBreach2: .mp3
             default: .wav
             }
