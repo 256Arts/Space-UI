@@ -53,8 +53,8 @@ struct ThemePropertyTests {
     /// With Extra Fonts off — the shipping default — no seed may land on a Star Wars face.
     @Test(arguments: TestSeeds.sweep)
     func defaultThemesAvoidExtraFonts(seed: UInt64) throws {
-        try #require(!Font.Name.extraFontsEnabled, "Extra Fonts must be off in the test host for this to mean anything")
-        let system = SystemStyles(config: .seedOnly(seed))
+        // Passed explicitly: the test host is the Show build, which forces Extra Fonts on.
+        let system = SystemStyles(config: .seedOnly(seed), extraFontsEnabled: false)
         if case .bundled(let name) = try #require(system.font) {
             #expect(!name.isExtra)
         }
