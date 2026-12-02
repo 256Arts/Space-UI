@@ -234,7 +234,7 @@ struct SystemStyles: Sendable, Equatable {
     let buttonSoundResource: AudioController.Resource
     let alarmSoundResource: AudioController.Resource
     
-    init(config: Config, extraFontsEnabled: Bool = Font.Name.extraFontsEnabled) {
+    init(config: Config) {
         self.generationID = SystemStyles.generationCounter.add(1, ordering: .relaxed).newValue
         self.seed = config.seed
         let random = SeededRandom(seed: seed)
@@ -385,7 +385,7 @@ struct SystemStyles: Sendable, Equatable {
             + [WeightedDesignElement(baseWeight: 8, design: DesignTraits(), element: ThemeFont.alien(alienFont))]
         // One weighted draw whatever survives the filter, so opting in or out of the extra fonts changes which
         // face this seed gets and nothing else downstream in the stream (sounds, screen).
-        let candidateFonts = extraFontsEnabled ? allFonts : allFonts.filter {
+        let candidateFonts = Font.Name.extraFontsEnabled ? allFonts : allFonts.filter {
             if case .bundled(let name) = $0.element { !name.isExtra } else { true }
         }
         let defaultFont = random.nextWeightedElement(in: candidateFonts, with: design)!

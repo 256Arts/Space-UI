@@ -55,13 +55,8 @@ extension Font {
 
         /// Whether the user has opted into the Star Wars faces. Deliberately a per-device setting like the screen
         /// shape override — it is not part of the `Config` the room's peers share.
-        /// The private Show build always has them: its story is designed in these faces.
         static var extraFontsEnabled: Bool {
-            #if STORY
-            true
-            #else
             UserDefaults.standard.bool(forKey: UserDefaults.Key.extraFonts)
-            #endif
         }
 
         var defaultFontSize: CGFloat {
@@ -82,9 +77,16 @@ extension Font {
     }
     
     /// The legible Latin face used for text the user actually has to read. Aurebesh English is one of the extra
-    /// faces, so without them this falls back to the system font — same shape as `spaceFont`'s nil path.
+    /// faces, so without them this falls back to the system font — same shape as `spaceFont`'s nil path. The private
+    /// Show build always uses it: the story's titles are designed in this face, and the build never ships publicly.
+    /// Theme generation still honours the setting there (see `SystemStyles`).
     static func english(size: CGFloat = Font.Name.aurebeshEnglish.defaultFontSize) -> Font {
-        guard Font.Name.extraFontsEnabled else {
+        #if STORY
+        let useAurebeshEnglish = true
+        #else
+        let useAurebeshEnglish = Font.Name.extraFontsEnabled
+        #endif
+        guard useAurebeshEnglish else {
             return Font.system(size: size, weight: .bold)
         }
         return Font.custom(Font.Name.aurebeshEnglish.rawValue, fixedSize: size).weight(.heavy)
