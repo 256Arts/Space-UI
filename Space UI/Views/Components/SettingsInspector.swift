@@ -59,7 +59,10 @@ struct SettingsInspector: View {
         .buttonStyle(.automatic)
         .lineSpacing(0)
         .foregroundColor(.primary)
-        .tint(.accentColor)
+        // A little wider than the system default, which truncates the longer rows.
+        #if !os(visionOS)
+        .inspectorColumnWidth(min: 340, ideal: 420, max: 560)
+        #endif
     }
 
     // MARK: - Sections
