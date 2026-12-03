@@ -23,16 +23,6 @@ enum Page: String {
     static var defaultPage: Page { .lockScreen }
     #endif
 
-    /// Whether this is the show's own page — false throughout the App Store build, so the affordances that
-    /// stand down for a live show (the settings edge swipe) are simply always on there.
-    var isStory: Bool {
-        #if STORY
-        self == .story
-        #else
-        false
-        #endif
-    }
-
     /// Whether this page is a puzzle the emergency itself owns, and so should be dismissed when the emergency
     /// ends. See `EmergencyPuzzle`.
     var isEmergencyPuzzle: Bool {

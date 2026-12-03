@@ -302,9 +302,8 @@ struct UIRootView: View {
                 }
                 #endif
 
-                // Not on an external screen (nobody is touching it) and not during the show, which runs
-                // unattended — a stray swipe must not open settings over a live scene.
-                guard !isExternal, !visiblePage.isStory,
+                // Not on an external screen: nobody is touching it.
+                guard !isExternal,
                       gesture.startLocation.x > rootWidth - 20, isLeftward else { return }
                 appController.showingSettingsInspector = true
             }
