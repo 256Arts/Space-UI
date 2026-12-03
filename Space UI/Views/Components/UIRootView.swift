@@ -323,8 +323,9 @@ struct UIRootView: View {
     private var settingsInspector: some View {
         SettingsInspector(isPresented: Bindable(appController).showingSettingsInspector)
             .environment(appController)
-            // Still ordinary system controls, but in the seed's light or dark appearance.
+            // Still ordinary system controls, but in the seed's light or dark appearance and primary color.
             .environment(\.colorScheme, system.colors.useLightAppearance ? .light : .dark)
+            .tint(system.colors.color(.primary, opacity: .max))
     }
 }
 
