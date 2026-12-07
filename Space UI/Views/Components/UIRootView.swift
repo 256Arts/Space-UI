@@ -324,7 +324,9 @@ struct UIRootView: View {
         SettingsInspector(isPresented: Bindable(appController).showingSettingsInspector)
             .environment(appController)
             // Still ordinary system controls, but in the seed's light or dark appearance and primary color.
-            .environment(\.colorScheme, system.colors.useLightAppearance ? .light : .dark)
+            // `preferredColorScheme`, not the `colorScheme` environment: the inspector's container and the Form's
+            // grouped background are drawn by the system, which only follows the former.
+            .preferredColorScheme(system.colors.useLightAppearance ? .light : .dark)
             .tint(system.colors.color(.primary, opacity: .max))
     }
 }
