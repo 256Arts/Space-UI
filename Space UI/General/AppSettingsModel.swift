@@ -41,7 +41,7 @@ enum SettingsLink: String, CaseIterable, Identifiable {
 
     var url: URL {
         switch self {
-        case .developerWebsite: URL(string: "https://www.jaydenirwin.com/")!
+        case .developerWebsite: URL(string: "https://www.256arts.com/")!
         case .community: URL(string: "https://www.256arts.com/joincommunity/")!
         case .gitHub: URL(string: "https://github.com/256Arts/Space-UI")!
         case .alienFont: URL(string: "https://apps.apple.com/app/alien-font/id\(appStoreID!)")!

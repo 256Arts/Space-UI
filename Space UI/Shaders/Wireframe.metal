@@ -1,11 +1,3 @@
-//
-//  Wireframe.metal
-//  Space UI
-//
-//  Created by 256 Arts Developer on 2024-11-11.
-//  Copyright © 2024 256 Arts. All rights reserved.
-//
-
 #include <metal_stdlib>
 #include <RealityKit/RealityKit.h>
 

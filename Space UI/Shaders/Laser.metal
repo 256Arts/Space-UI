@@ -1,11 +1,3 @@
-//
-//  Laser.metal
-//  Space UI
-//
-//  Created by 256 Arts Developer on 2026-07-06.
-//  Copyright © 2026 256 Arts. All rights reserved.
-//
-
 #include <metal_stdlib>
 // RealityKit's CustomMaterial shader headers don't exist on visionOS (see the #if !os(visionOS) fallbacks
 // in the Swift call sites), so compile this shader out where they're absent.

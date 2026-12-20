@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-08-23.
-
 import SwiftUI
 
 // tvOS asks none of these questions — it has one fixed, full-bleed screen, so nothing there consults a screen

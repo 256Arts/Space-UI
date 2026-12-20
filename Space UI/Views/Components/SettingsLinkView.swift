@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-11-13.
-
 import StoreKit
 import SwiftUI
 

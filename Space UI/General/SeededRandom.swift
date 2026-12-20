@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-08-23.
-
 /// The app's deterministic generator: SplitMix64 expands the seed into xoshiro256\*\* state, and every draw after
 /// that is pure integer math. Two devices given the same `Config` therefore generate byte-identical themes no
 /// matter which OS or framework version they are running — the property the whole room's coherence rests on.

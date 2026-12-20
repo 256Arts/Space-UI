@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-09-03.
-
 import Foundation
 import SwiftUI
 #if canImport(UIKit)

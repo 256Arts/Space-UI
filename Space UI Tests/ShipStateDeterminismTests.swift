@@ -1,7 +1,3 @@
-//
-//  Created by 256 Arts Developer on 2026-08-17.
-//
-
 import Testing
 @testable import Space_UI
 

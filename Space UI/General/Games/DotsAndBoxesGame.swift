@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-08-23.
-
 /// The rules of the lock screen's dots and boxes, with no SwiftUI in them, so `DotsAndBoxesPage` is only the
 /// drawing of a board and a whole game can be played in a test without a view.
 ///

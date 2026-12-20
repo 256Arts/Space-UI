@@ -1,11 +1,3 @@
-//
-//  Shaders.metal
-//  Space UI
-//
-//  Created by 256 Arts Developer on 2023-09-03.
-//  Copyright © 2023 256 Arts Developer. All rights reserved.
-//
-
 #include <metal_stdlib>
 #include <SwiftUI/SwiftUI_Metal.h>
 using namespace metal;

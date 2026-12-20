@@ -1,7 +1,3 @@
-//
-//  Created by 256 Arts Developer on 2026-08-16.
-//
-
 /// The show's beats, as they travel between devices.
 ///
 /// Deliberately outside `StoryState` and outside the Show target, because `PeerSessionController.Message`

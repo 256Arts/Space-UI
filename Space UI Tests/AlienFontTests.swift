@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-11-11.
-
 import AlienFontKit
 import CoreText
 import Testing

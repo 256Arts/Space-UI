@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-08-23.
-
 import Foundation
 
 /// Fractal value noise on an integer lattice that wraps in `y`: sampling `y` across `0..<1` covers exactly one

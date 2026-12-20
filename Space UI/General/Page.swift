@@ -1,5 +1,3 @@
-// Created by 256 Arts Developer on 2026-08-23.
-
 import SwiftUI
 
 // The tvOS variant declares its own, much smaller `Page` — it renders only the external pages — so this one
